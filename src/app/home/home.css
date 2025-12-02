@@ -1,0 +1,151 @@
+/* Full page hero background */
+:host {
+  display: block;
+  height: 100vh;
+  position: relative;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  overflow: hidden;
+}
+/* Background video */
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;      /* keeps video behind everything */
+  filter: brightness(45%); /* dark overlay */
+}
+
+
+/* Center hero content */
+.hero-container {
+  text-align: center;
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Main heading */
+.hero-title {
+  font-size: 4rem;
+  font-weight: 300;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.hero-title span {
+  color: #ff1e1e;  /* red highlight */
+  font-weight: 400;
+}
+
+/* Subtitle */
+.hero-sub {
+  font-size: 1rem;
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* Buttons */
+.btn-container {
+  margin-top: 30px;
+}
+
+.btn-main {
+  padding: 12px 28px;
+  margin: 8px;
+  border: none;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-red {
+  background: #ff1e1e;
+  color: white;
+}
+
+.btn-red:hover {
+  background: #cc0000;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: white;
+  color: black;
+}
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.85);
+  border-bottom: 2px solid red;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: red;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  transition: 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background: red;
+  color: white;
+}
+
+/* Push hero down so navbar doesn’t overlap */
+.hero-container {
+  margin-top: 100px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;            /* decreased from 25px */
+  list-style: none;
+  padding-right: 40px;  /* pulls menu slightly left */
+}
+
+.navbar {
+  padding: 15px 20px;
+   padding-right: 20px !important;    /* reduce side padding */
+}
+
+.nav-links a {
+  white-space: nowrap;  /* prevents breaking into two lines */
+}
+
+
+
+

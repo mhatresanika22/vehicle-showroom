@@ -1,0 +1,40 @@
+
+<div class="bike-page-container">
+
+  <h2 class="title">Bike Details</h2>
+
+  <button class="btn-main btn-outline" (click)="getAllBikes()">
+    Get All Bikes
+  </button>
+
+  <div class="table-wrapper">
+    <table>
+      <tr>
+        <th>Bike ID</th>
+        <th>Bike Color</th>
+        <th>Bike Model</th>
+        <th>Bike Price</th>
+      </tr>
+
+      <tr *ngFor="let bike of myBikeList">
+        <td>{{bike.id}}</td>
+        <td>{{bike.color}}</td>
+        <td>{{bike.model}}</td>
+        <td>{{bike.price}}</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- ⭐ New Button Group -->
+  <div class="button-row">
+    <button class="btn-main btn-outline" (click)="addNewBike()">Add New Bike</button>
+
+    <button class="btn-main btn-outline" routerLink="/getbikebyid">Get Bike By ID</button>
+
+    <button class="btn-main btn-outline" routerLink="/updatebike">Update Bike</button>
+
+    <button class="btn-main btn-outline" routerLink="/deletebike">Delete Bike</button>
+  </div>
+
+</div>
+

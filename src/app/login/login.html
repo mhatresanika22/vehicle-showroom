@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    
+       <div class="login-container">
+    <h2>Login</h2>
+
+      <div>
+        <input #userid type="text" placeholder="UserID"><br>
+        <input #password type="password" placeholder="Password"><br>
+
+        <button type="button" (click)="getvalues(userid.value, password.value)">Login!!</button>
+
+
+
+    <div class="register-section">
+        don't have an account? <br>
+        <a routerLink="/register">Go to Register</a>
+    </div>
+
+    <a routerLink="/test" class="testing-btn">Go to testing page</a>
+</div>
+       </div>
+   
+
+    
+</body>
+</html>

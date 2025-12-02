@@ -1,0 +1,102 @@
+.about-container {
+  margin-top: 120px;
+  padding: 30px;
+  color: white;
+  text-align: center;
+  background: url("https://wallpaperaccess.com/full/6284186.jpg");
+  background-size: cover;
+}
+
+h1 {
+  color: red;
+  margin-bottom: 10px;
+}
+
+.sub-text {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.about-card {
+  background: rgba(0, 0, 0, 0.75);
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 700px;
+  border-radius: 12px;
+  border-left: 4px solid red;
+  border-right: 4px solid red;
+  box-shadow: 0 0 10px red;
+}
+
+.about-card h2 {
+  color: red;
+}
+
+.about-card ul {
+  text-align: left;
+  margin-left: 30%;
+}
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.85);
+  border-bottom: 2px solid red;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: red;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  transition: 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background: red;
+  color: white;
+}
+
+/* Push hero down so navbar doesn’t overlap */
+.hero-container {
+  margin-top: 100px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;            /* decreased from 25px */
+  list-style: none;
+  padding-right: 40px;  /* pulls menu slightly left */
+}
+
+.navbar {
+  padding: 15px 20px;
+   padding-right: 20px !important;    /* reduce side padding */
+}
+
+.nav-links a {
+  white-space: nowrap;  /* prevents breaking into two lines */
+}
+
+

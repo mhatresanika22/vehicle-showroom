@@ -1,0 +1,16 @@
+.confirm-page {
+  text-align: center;
+  padding-top: 80px;
+  color: white;
+  background: black;
+  min-height: 100vh;
+}
+
+.box {
+  width: 400px;
+  margin: auto;
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 12px green;
+}

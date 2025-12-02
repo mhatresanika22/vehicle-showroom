@@ -1,0 +1,118 @@
+/* Page Background */
+.bike-page-container {
+  padding: 40px 0;
+  min-height: 100vh;
+  background: url('https://static.vecteezy.com/system/resources/previews/006/076/792/non_2x/10-abstract-modern-attractive-black-and-red-background-free-vector.jpg');
+  background-size: cover;
+  background-position: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.title {
+  color: #ddeb75;
+  font-family: cursive;
+  font-size: 32px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* Get All Bikes Button */
+.btn-main {
+  display: block;
+  margin: 0 auto 25px auto;
+  padding: 12px 25px;
+  background: linear-gradient(45deg, #ff0000, #990000);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.25s ease-in-out;
+  box-shadow: 0px 0px 12px rgba(255, 0, 0, 0.5);
+}
+
+.btn-main:hover {
+  background: linear-gradient(45deg, #ff1a1a, #cc0000);
+  transform: scale(1.08);
+  box-shadow: 0px 0px 20px rgba(255, 0, 0, 0.75);
+}
+
+.btn-outline {
+  border: 2px solid red;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+  width: 80%;
+  margin: auto;
+  backdrop-filter: blur(4px);
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+}
+
+th {
+  background: rgba(255, 0, 0, 0.85);
+  color: white;
+  padding: 14px;
+  font-size: 17px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+td {
+  padding: 14px;
+  color: white;
+  font-size: 16px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 0, 0, 0.35);
+}
+
+tr:hover td {
+  background: rgba(255, 0, 0, 0.15);
+  transition: 0.25s ease-in-out;
+}
+
+table, th, td {
+  border: none !important;
+}
+
+/* Button Row */
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.btn-main {
+  padding: 12px 20px;
+  background: red;
+  color: white;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-main:hover {
+  background: darkred;
+  transform: scale(1.05);
+}
+
+.btn-outline {
+  border: 2px solid red !important;
+}

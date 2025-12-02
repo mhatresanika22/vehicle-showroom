@@ -1,0 +1,22 @@
+<div class="get-page">
+<div class="container">
+  <h1>Find Car By ID</h1>
+
+  <div class="input-box">
+    <label>Enter Car ID:</label>
+    <input type="number" [(ngModel)]="carId" placeholder="Car ID">
+  </div>
+
+  <button class="btn-main" (click)="getCar()">Search</button>
+
+  <p class="error" *ngIf="errorMsg">{{ errorMsg }}</p>
+
+  
+  <div class="result" *ngIf="car">
+    <h3>Car Details</h3>
+    <p><strong>Model:</strong> {{car.model}}</p>
+    <p><strong>Color:</strong> {{car.color}}</p>
+    <p><strong>Price:</strong> {{car.price}}</p>
+  </div>
+</div>
+</div>

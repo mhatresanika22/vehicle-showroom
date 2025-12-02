@@ -1,0 +1,38 @@
+<div class="car-page-container">
+
+  <h2 class="title">Car Details</h2>
+
+  <button class="btn-main btn-outline" (click)="getAllCars()">
+    Get All Cars
+  </button>
+
+  <div class="table-wrapper">
+    <table>
+      <tr>
+        <th>Car ID</th>
+        <th>Car Color</th>
+        <th>Car Model</th>
+        <th>Car Price</th>
+      </tr>
+
+      <tr *ngFor="let car of myCarList">
+        <td>{{car.id}}</td>
+        <td>{{car.color}}</td>
+        <td>{{car.model}}</td>
+        <td>{{car.price}}</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- ⭐ New Button Group -->
+  <div class="button-row">
+    <button class="btn-main btn-outline" (click)="addNewCar()">Add New Car</button>
+
+    <button class="btn-main btn-outline" routerLink="/getcarbyid">Get Car By ID</button>
+
+    <button class="btn-main btn-outline" routerLink="/updatecar">Update Car</button>
+
+    <button class="btn-main btn-outline" routerLink="/deletecar">Delete Car</button>
+  </div>
+
+</div>

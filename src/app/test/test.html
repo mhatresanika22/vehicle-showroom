@@ -1,0 +1,107 @@
+<!-- <form [formGroup]="userinfo1" (ngSubmit)="onsubmit()" class="register-form">
+  <h1>Register User</h1>
+
+  <label>Name:</label>
+  <input type="text" formControlName="name" required>
+
+  <label>Surname:</label>
+  <input type="text" formControlName="Surname">
+
+  <label>DOB:</label>
+  <input type="date" formControlName="DOB">
+
+  <label>Gender:</label>
+  <div class="gender-group">
+    <label><input type="radio" formControlName="Gender" value="Male"> Male</label>
+    <label><input type="radio" formControlName="Gender" value="Female"> Female</label>
+  </div>
+
+  <label>Address:</label>
+  <input type="text" formControlName="Address">
+
+  <label>City:</label>
+  <input type="text" formControlName="City">
+
+  <label>Email:</label>
+  <input type="email" formControlName="Email">
+
+  <label>Username:</label>
+  <input type="text" formControlName="Username">
+
+  <label>Password:</label>
+  <input type="password" formControlName="Password">
+
+  <button type="submit" [disabled]="userinfo1.invalid">Register Using Reactive Template</button>
+</form>  -->
+
+<!-- s->{{s}}<br>
+s->{{s |uppercase }}<br>
+s->{{s |lowercase}}<br>
+s->{{s |date}}<br> 
+ s->{{s |titlecase}}<br>
+p->{{p}}<br>
+age->{{age}} 
+ birthdate->{{bd}} 
+ Movie->{{Movie |json}}<br>
+ p->{{p |currency:'INR'}}<br>
+p->{{p |currency:'USD'}}<br>
+date->{{d.getDate()}}<br>
+date->{{d.getDay()}}<br>
+date->{{d.getFullYear()}}<br>
+date->{{d.getHours()}}<br>
+date->{{d.getMilliseconds()}}<br>
+date->{{d.getMinutes()}}<br>
+date->{{d.getMonth()}}<br>
+date->{{d.getSeconds()}}<br>
+date->{{d.getTime()}}<br>
+date->{{d.getTimezoneOffset()}}<br>
+date->{{d.getUTCDate()}}<br>
+date->{{d.getUTCDay()}}<br>
+date->{{d.getUTCFullYear()}}<br>
+date->{{d.getUTCHours()}}<br>
+date->{{d.setUTCMilliseconds(1)}}<br>
+date->{{d.setUTCMinutes(1)}}<br>
+date->{{d.setUTCMonth(1)}}<br>
+date->{{d.toISOString()}}<br>
+date->{{d.toJSON()}}<br>
+date->{{d.toLocaleDateString()}}<br>
+date->{{d.toLocaleString()}}<br>
+date->{{d.toLocaleTimeString()}}<br>
+date->{{d.toString()}}<br>
+date->{{d.toTimeString()}}<br>
+date->{{d.toUTCString()}}<br>
+date->{{d.valueOf()}}<br>
+
+@if (age>=18) {<h3>Yes!!!</h3>}
+@else {<h3>No!!!</h3>} 
+
+p->{{p |p1}}
+ <button (click)="getdDataFromService()">Get data!!</button>
+
+ @for (c of carlist; track c) {
+  <h3>{{c}}</h3>
+ } -->
+
+ <!-- <button routerLink="/getAllCars" (click)="goToAllCars()">Go to get all cars</button> -->
+ <!-- <button routerLink="/getCar" (click)="goToGetCar()">Go to get car</button> -->
+<br><br>
+ <button  class="btn-main btn-outline" (click)="getAllCars()">Get All Cars</button><br>
+ <table border="1">
+    <tr>
+      <th>Car ID</th>
+      <th>Car Color</th>
+      <th>Car Model</th>
+      <th>Car Price</th>
+    </tr>
+    <tr *ngFor="let car of myCarList">
+      <td>{{car.id}}</td>
+      <td>{{car.color}}</td>
+      <td>{{car.model}}</td>
+      <td>{{car.price}}</td>
+    </tr>
+  
+ </table>
+
+ <!-- <button (click)="addCar()">Add new Car</button>  -->
+ <br><br>
+  

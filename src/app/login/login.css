@@ -1,0 +1,93 @@
+/* Full-screen background */
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://static.vecteezy.com/system/resources/previews/027/533/475/non_2x/car-or-bike-smokie-background-realistic-ai-generative-free-photo.jpg") no-repeat center center/cover;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Main login box */
+.login-container {
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(6px);
+  padding: 40px;
+  width: 340px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  text-align: center;
+}
+
+/* Title */
+.login-container h2 {
+  color: #fff;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+/* Input fields */
+.login-container input {
+  width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #ffffffd2;
+  font-size: 14px;
+}
+
+/* Login button */
+.login-container button {
+  width: 95%;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #ff0040;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background: #ff335f;
+  transform: scale(1.05);
+}
+
+/* Register link section */
+.register-section {
+  margin-top: 15px;
+  color: #eee;
+  font-size: 14px;
+}
+
+.register-section a,
+.testing-btn {
+  color: #650707;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.register-section a:hover,
+.testing-btn:hover {
+  text-decoration: underline;
+  color: #650707;
+}
+
+/* Testing page button */
+.testing-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 8px 12px;
+  background: rgba(255,255,255,0.3);
+  border-radius: 8px;
+}

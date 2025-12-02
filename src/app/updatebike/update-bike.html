@@ -1,0 +1,27 @@
+<div class="get-page">
+  <div class="container">
+
+    <h1>Update Bike</h1>
+
+    <input type="number" [(ngModel)]="bikeId" placeholder="Enter Bike ID">
+
+    <button class="btn-main" (click)="findBike()">Find Bike</button>
+
+    <form *ngIf="bike" (ngSubmit)="updateBike()">
+
+      <label>Model</label>
+      <input [(ngModel)]="bike.model" name="model">
+
+      <label>Color</label>
+      <input [(ngModel)]="bike.color" name="color">
+
+      <label>Price</label>
+      <input [(ngModel)]="bike.price" name="price">
+
+      <button class="btn-main" type="submit">Update</button>
+
+    </form>
+
+  </div>
+</div>
+

@@ -1,0 +1,116 @@
+.contact-container {
+  margin-top: 110px;
+  padding: 30px;
+  text-align: center;
+  background: url("https://cdn.pixabay.com/photo/2021/01/29/17/24/hand-5961660_1280.jpg");
+  background-size: cover;
+  min-height: 100vh;
+}
+
+h1 {
+  color: red;
+  margin-bottom: 25px;
+}
+
+.contact-form {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 30px;
+  width: 400px;
+  margin: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px red;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: black;
+  border: 2px solid red;
+  color: white;
+  border-radius: 8px;
+}
+
+.contact-form textarea {
+  height: 120px;
+}
+
+.btn-submit {
+  width: 100%;
+  background: red;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background: darkred;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.85);
+  border-bottom: 2px solid red;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: red;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-size: 18px;
+  color: white;
+  transition: 0.3s ease;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+.nav-links a:hover {
+  background: red;
+  color: white;
+}
+
+/* Push hero down so navbar doesn’t overlap */
+.hero-container {
+  margin-top: 100px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;            /* decreased from 25px */
+  list-style: none;
+  padding-right: 40px;  /* pulls menu slightly left */
+}
+
+.navbar {
+  padding: 15px 20px;
+   padding-right: 20px !important;    /* reduce side padding */
+}
+
+.nav-links a {
+  white-space: nowrap;  /* prevents breaking into two lines */
+}
+
+

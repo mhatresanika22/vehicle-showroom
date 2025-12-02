@@ -1,0 +1,30 @@
+<div class="ride-page">
+  <div class="ride-card">
+
+    <h2>Book a Test Ride</h2>
+
+    <form (ngSubmit)="bookRide()">
+
+      <label>Full Name</label>
+      <input type="text" [(ngModel)]="ride.name" name="name" required>
+
+      <label>Phone Number</label>
+      <input type="text" [(ngModel)]="ride.phone" name="phone" required>
+
+      <label>Select Vehicle</label>
+      <select [(ngModel)]="ride.vehicle" name="vehicle" required>
+        <option value="">-- Choose Vehicle --</option>
+        <option value="Car">Car</option>
+        <option value="Bike">Bike</option>
+      </select>
+
+      <label>Preferred Date</label>
+      <input type="date" [(ngModel)]="ride.date" name="date" required>
+
+      <button class="btn-main" type="submit" >Book Test Ride</button>
+      
+
+    </form>
+  </div>
+</div>
+

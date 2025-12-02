@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("https://static.vecteezy.com/system/resources/previews/007/933/882/non_2x/abstract-metallic-red-black-cyber-dark-grey-hexagon-mesh-design-modern-futuristic-background-vector.jpg") no-repeat center center/cover;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+/* ===== Center Page ===== */
+.automatic-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding-top: 40px;
+}
+
+/* ===== Card Style ===== */
+.card-box {
+  width: 350px;
+  background: black;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card-box:hover {
+  transform: scale(1.01);
+}
+
+/* ===== Title Bar ===== */
+.card-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fdf9f9;
+  border-bottom: 2px solid #640f0f;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* ===== Cars Grid ===== */
+.car-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+/* ===== Car Image Box ===== */
+.car-item {
+  text-align: center;
+}
+
+.car-img {
+  width: 90px;
+  height: 70px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2px solid #640f0f;
+  transition: 0.3s;
+}
+
+.car-img:hover {
+  transform: scale(1.08);
+}
+
+/* ===== Car Text ===== */
+.car-name {
+  margin-top: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #d5cccc;
+}
+
+/* ===== Back Button ===== */
+.back-btn {
+  background-color: red;
+  color: black;
+  padding: 8px 20px;
+  border: none;
+  margin-top: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background-color: whitesmoke;
+}

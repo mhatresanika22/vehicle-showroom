@@ -1,0 +1,48 @@
+.get-page {
+   padding: 40px 0;
+  min-height: 100vh;
+  background: url('https://wallpaperaccess.com/full/6284186.jpg');
+  background-size: cover;
+  background-position: center;
+  font-family: "Poppins", sans-serif;
+}
+
+
+.container {
+  width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #111;
+  border-radius: 12px;
+  box-shadow: 0 0 12px red;
+  color: white;
+}
+
+h1 {
+  text-align: center;
+  color: red;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  background: black;
+  border: 2px solid red;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.btn-main {
+  width: 100%;
+  padding: 12px;
+  background: red;
+  color: white;
+  border-radius: 10px;
+  border: none;
+  margin-top: 10px;
+}
+
+.btn-main:hover {
+  background: darkred;
+}

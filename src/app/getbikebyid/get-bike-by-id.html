@@ -1,0 +1,23 @@
+
+
+<div class="get-page">
+  <div class="container">
+    <h1>Find Bike By ID</h1>
+
+    <div class="input-box">
+      <label>Enter Bike ID:</label>
+      <input type="number" [(ngModel)]="bikeId" placeholder="Bike ID">
+    </div>
+
+    <button class="btn-main" (click)="getBike()">Search</button>
+
+    <p class="error" *ngIf="errorMsg">{{ errorMsg }}</p>
+
+    <div class="result" *ngIf="bike">
+      <h3>Bike Details</h3>
+      <p><strong>Model:</strong> {{bike.model}}</p>
+      <p><strong>Color:</strong> {{bike.color}}</p>
+      <p><strong>Price:</strong> {{bike.price}}</p>
+    </div>
+  </div>
+</div>
